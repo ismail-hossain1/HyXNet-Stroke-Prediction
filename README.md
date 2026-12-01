@@ -24,8 +24,13 @@ Official implementation of **HyXNet**, an explainable hybrid ensemble framework 
 
 ## Getting Started
 
+## Getting Started
+
 1. Clone the repository:
 
    ```bash
    git clone [https://github.com/ismail-hossain1/HyXNet-Stroke-Prediction.git](https://github.com/ismail-hossain1/HyXNet-Stroke-Prediction.git)
    cd HyXNet-Stroke-Prediction
+   ```
+
+2. Install dependencies and open the notebooks in order starting with preprocessing and splitting (`Brain Stroke Preprocessing part 2.ipynb` / `01_Preprocessing_and_Splitting.ipynb`), followed by baseline and proposed model training.
